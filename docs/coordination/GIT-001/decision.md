@@ -1,6 +1,6 @@
 # GIT-001 决策记录
 
-状态：`ACTIVE`
+状态：`DONE`
 
 ## 已决定
 
@@ -15,3 +15,10 @@
 - `origin` 指向用户确认的 GitHub 仓库。
 - 推送后的远端 `main` commit 与本地 `HEAD` 一致。
 - 工作区状态、排除清单和最终独立审查结果已记录。
+
+## 结果
+
+- 本地默认分支：`main`。
+- 远程：`origin` → `https://github.com/xiaoshitou150/OmniShelf.git`。
+- 首次基线提交：`6a46252`。
+- `.build/`、DerivedData、Xcode 用户状态和凭据材料未进入仓库。

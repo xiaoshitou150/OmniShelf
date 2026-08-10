@@ -1,7 +1,7 @@
 # GIT-001 讨论记录
 
 任务：初始化 Git 并推送到用户的 GitHub 仓库  
-状态：`ACTIVE`
+状态：`DONE`
 
 ## 参与计划
 
@@ -44,6 +44,14 @@
 - 用户已提供 Git 作者身份和 SSH clone URL；敏感认证信息不写入仓库。
 - 远程目标：`git@github.com:xiaoshitou150/OmniShelf.git`。
 - 待验证：本机 SSH 权限、远端仓库存在性及 `main` 推送结果。
+
+## 推送结果
+
+- 首次提交：`6a46252`（`Initial OmniShelf project baseline`）。
+- SSH 22 端口连接被关闭，SSH 443 可达但本机没有可用 GitHub 公钥。
+- 经用户授权安装 GitHub CLI，并通过浏览器设备流程登录 `xiaoshitou150`。
+- `origin` 改用等价 HTTPS URL：`https://github.com/xiaoshitou150/OmniShelf.git`。
+- `main` 已成功推送并设置跟踪 `origin/main`；认证凭据未写入仓库。
 
 ## 第二轮 staged 复审
 
