@@ -1,0 +1,24 @@
+# Build products
+.build/
+DerivedData/
+build/
+
+# Xcode user state
+**/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.swiftpm/
+
+# Local environment and credentials
+.env
+.env.*
+*.p12
+*.cer
+*.pem
+*.mobileprovision
+
+# macOS
+.DS_Store
